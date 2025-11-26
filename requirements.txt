@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+matplotlib
+seaborn
+joblib
+umap-learn
+nbformat
+umap-learn
+
